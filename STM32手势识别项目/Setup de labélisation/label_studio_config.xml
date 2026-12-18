@@ -1,0 +1,20 @@
+<!-- Configuration Label Studio pour les CSV de l'onglet Enregistrement
+     (colonnes : time [ms], acc_x, acc_y, acc_z [g]).
+     Import : Settings > Labeling Interface > Code, puis importer les CSV
+     comme "Time Series". Selectionner un label puis glisser sur le graphe. -->
+<View>
+  <Header value="Selectionnez un geste puis surlignez la zone correspondante"/>
+  <TimeSeriesLabels name="label" toName="ts">
+    <Label value="Cercle" background="#6366f1"/>
+    <Label value="Haut en bas" background="#06b6d4"/>
+    <Label value="Bonjour" background="#22c55e"/>
+    <Label value="Coup de poing" background="#f59e0b"/>
+    <Label value="Uppercut" background="#ef4444"/>
+  </TimeSeriesLabels>
+  <TimeSeries name="ts" valueType="url" value="$csv" sep=","
+              timeColumn="time" timeDisplayFormat=",.0f" overviewChannels="acc_x,acc_y,acc_z">
+    <Channel column="acc_x" legend="acc_x (g)" strokeColor="#6366f1" displayFormat=",.3f"/>
+    <Channel column="acc_y" legend="acc_y (g)" strokeColor="#06b6d4" displayFormat=",.3f"/>
+    <Channel column="acc_z" legend="acc_z (g)" strokeColor="#f59e0b" displayFormat=",.3f"/>
+  </TimeSeries>
+</View>

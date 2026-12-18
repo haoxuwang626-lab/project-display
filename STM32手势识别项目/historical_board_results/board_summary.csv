@@ -1,0 +1,10 @@
+team,accuracy,avg_inference_time,total_samples
+hackathon_q10,0.2883,0.0242,1228
+
+Confusion Matrix
+True \ Pred,Cercle,Haut en bas,Bonjour,Coup de poing,Uppercut
+Cercle,67,23,19,18,94
+Haut en bas,75,53,2,9,87
+Bonjour,57,20,55,13,77
+Coup de poing,66,47,25,24,54
+Uppercut,94,41,32,21,155
