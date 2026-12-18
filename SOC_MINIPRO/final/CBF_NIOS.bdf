@@ -1,0 +1,194 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2018  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details.
+*/
+(header "graphic" (version "1.4"))
+(pin
+	(input)
+	(rect 192 424 360 440)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "CLK" (rect 5 0 26 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+	(annotation_block (location)(rect 168 392 296 416))
+)
+(pin
+	(input)
+	(rect 136 544 304 560)
+	(text "INPUT" (rect 125 0 153 10)(font "Arial" (font_size 6)))
+	(text "KEY[3..0]" (rect 5 0 54 12)(font "Arial" ))
+	(pt 168 8)
+	(drawing
+		(line (pt 84 12)(pt 109 12))
+		(line (pt 84 4)(pt 109 4))
+		(line (pt 113 8)(pt 168 8))
+		(line (pt 84 12)(pt 84 4))
+		(line (pt 109 4)(pt 113 8))
+		(line (pt 109 12)(pt 113 8))
+	)
+	(text "VCC" (rect 128 7 148 17)(font "Arial" (font_size 6)))
+)
+(pin
+	(output)
+	(rect 144 504 408 520)
+	(text "OUTPUT" (rect 225 0 263 10)(font "Arial" (font_size 6)))
+	(text "HEX2[6..0],HEX1[6..0],HEX0[6..0]" (rect 5 0 172 12)(font "Arial" ))
+	(pt 264 8)
+	(drawing
+		(line (pt 264 8)(pt 212 8))
+		(line (pt 212 4)(pt 186 4))
+		(line (pt 212 12)(pt 186 12))
+		(line (pt 212 12)(pt 212 4))
+		(line (pt 186 4)(pt 182 8))
+		(line (pt 182 8)(pt 186 12))
+		(line (pt 186 12)(pt 182 8))
+	)
+	(flipy)
+)
+(pin
+	(output)
+	(rect 136 456 384 472)
+	(text "OUTPUT" (rect 209 0 247 10)(font "Arial" (font_size 6)))
+	(text "HEX5[6..0],HEX4[6..0],HEX3[6..0]" (rect 5 0 159 17)(font "Intel Clear" ))
+	(pt 248 8)
+	(drawing
+		(line (pt 248 8)(pt 196 8))
+		(line (pt 196 4)(pt 170 4))
+		(line (pt 196 12)(pt 170 12))
+		(line (pt 196 12)(pt 196 4))
+		(line (pt 170 4)(pt 166 8))
+		(line (pt 166 8)(pt 170 12))
+		(line (pt 170 12)(pt 166 8))
+	)
+	(flipy)
+)
+(symbol
+	(rect 448 360 720 624)
+	(text "GBF_NIOS" (rect 104 -1 180 15)(font "Arial" (font_size 10)))
+	(text "inst" (rect 8 248 25 260)(font "Arial" ))
+	(port
+		(pt 0 72)
+		(input)
+		(text "clk_clk" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "clk_clk" (rect 4 61 41 75)(font "Arial" (font_size 8)))
+		(line (pt 0 72)(pt 112 72))
+	)
+	(port
+		(pt 0 192)
+		(input)
+		(text "keys_export[3..0]" (rect 0 0 99 14)(font "Arial" (font_size 8)))
+		(text "keys_export[3..0]" (rect 4 181 103 195)(font "Arial" (font_size 8)))
+		(line (pt 0 192)(pt 112 192)(line_width 3))
+	)
+	(port
+		(pt 0 112)
+		(output)
+		(text "hex_hi_export[20..0]" (rect 0 0 116 14)(font "Arial" (font_size 8)))
+		(text "hex_hi_export[20..0]" (rect 4 101 120 115)(font "Arial" (font_size 8)))
+		(line (pt 0 112)(pt 112 112)(line_width 3))
+	)
+	(port
+		(pt 0 152)
+		(output)
+		(text "hex_lo_export[20..0]" (rect 0 0 116 14)(font "Arial" (font_size 8)))
+		(text "hex_lo_export[20..0]" (rect 4 141 120 155)(font "Arial" (font_size 8)))
+		(line (pt 0 152)(pt 112 152)(line_width 3))
+	)
+	(port
+		(pt 0 232)
+		(output)
+		(text "vs_export[9..0]" (rect 0 0 86 14)(font "Arial" (font_size 8)))
+		(text "vs_export[9..0]" (rect 4 221 90 235)(font "Arial" (font_size 8)))
+		(line (pt 0 232)(pt 112 232)(line_width 3))
+	)
+	(drawing
+		(text "clk" (rect 97 43 114 58)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "clk" (rect 117 67 131 79)(font "Arial" (color 0 0 0)))
+		(text "hex_hi" (rect 75 83 117 98)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "export" (rect 117 107 147 119)(font "Arial" (color 0 0 0)))
+		(text "hex_lo" (rect 75 123 117 138)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "export" (rect 117 147 147 159)(font "Arial" (color 0 0 0)))
+		(text "keys" (rect 86 163 115 178)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "export" (rect 117 187 147 199)(font "Arial" (color 0 0 0)))
+		(text "vs" (rect 100 203 114 218)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "export" (rect 117 227 147 239)(font "Arial" (color 0 0 0)))
+		(text " GBF_NIOS " (rect 221 248 283 260)(font "Arial" ))
+		(line (pt 112 32)(pt 160 32))
+		(line (pt 160 32)(pt 160 248))
+		(line (pt 112 248)(pt 160 248))
+		(line (pt 112 32)(pt 112 248))
+		(line (pt 113 52)(pt 113 76))
+		(line (pt 114 52)(pt 114 76))
+		(line (pt 113 92)(pt 113 116))
+		(line (pt 114 92)(pt 114 116))
+		(line (pt 113 132)(pt 113 156))
+		(line (pt 114 132)(pt 114 156))
+		(line (pt 113 172)(pt 113 196))
+		(line (pt 114 172)(pt 114 196))
+		(line (pt 113 212)(pt 113 236))
+		(line (pt 114 212)(pt 114 236))
+		(line (pt 0 0)(pt 272 0))
+		(line (pt 272 0)(pt 272 264))
+		(line (pt 0 264)(pt 272 264))
+		(line (pt 0 0)(pt 0 264))
+	)
+)
+(connector
+	(pt 448 432)
+	(pt 360 432)
+)
+(connector
+	(text "Vs[9..0]" (rect 128 578 166 590)(font "Arial" ))
+	(pt 128 592)
+	(pt 448 592)
+	(bus)
+)
+(connector
+	(pt 448 552)
+	(pt 304 552)
+	(bus)
+)
+(connector
+	(pt 448 512)
+	(pt 408 512)
+	(bus)
+)
+(connector
+	(pt 440 472)
+	(pt 440 464)
+	(bus)
+)
+(connector
+	(pt 448 472)
+	(pt 440 472)
+	(bus)
+)
+(connector
+	(pt 440 464)
+	(pt 384 464)
+	(bus)
+)
