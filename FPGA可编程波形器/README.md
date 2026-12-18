@@ -1,4 +1,4 @@
-# FPGA 可编程波形发生器（SOC_MINIPRO）
+# FPGA 可编程波形发生器
 
 本项目使用 VHDL 和 Nios II 嵌入式 C 程序，在 Cyclone V FPGA 上实现可编程波形发生器（GBF）。
 
