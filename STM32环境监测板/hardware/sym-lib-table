@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "Project") (type "KiCad") (uri "${KIPRJMOD}/Project.kicad_sym") (options "") (descr "Localized KiCad symbols and TI pin-table symbol")))

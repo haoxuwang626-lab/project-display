@@ -5,3 +5,4 @@
 - [FPGA可编程波形器](FPGA可编程波形器/README.md)
 - [STM32手势识别项目](STM32手势识别项目/README.md)
 - [复合移动机器人自主导航与物料抓取](复合移动机器人自主导航与物料抓取/README.md)
+- [STM32环境监测板](STM32环境监测板/README.md)
