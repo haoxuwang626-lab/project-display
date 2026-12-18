@@ -1,0 +1,11 @@
+{
+  "name": "yellow_object_default",
+  "hsv_ranges": [
+    {
+      "lower": [18, 70, 60],
+      "upper": [38, 255, 255]
+    }
+  ],
+  "morph_kernel": 5,
+  "min_area": 800
+}

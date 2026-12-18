@@ -1,0 +1,16 @@
+{
+  "name": "red_object_default",
+  "hsv_ranges": [
+    {
+      "lower": [0, 80, 60],
+      "upper": [10, 255, 255]
+    },
+    {
+      "lower": [170, 80, 60],
+      "upper": [180, 255, 255]
+    }
+  ],
+  "morph_kernel": 5,
+  "min_area": 800
+}
+
